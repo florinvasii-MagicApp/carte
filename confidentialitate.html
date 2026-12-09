@@ -6,7 +6,7 @@
 <h1>Politica de confidențialitate<br>Agenda Maestrului 2027</h1>
 <p class="m">Ultima actualizare: 9 decembrie 2026</p>
 
-<p>Aplicația Agenda Maestrului 2027 („aplicația”) este publicată pe Google Play de Florin Vasii (florinvasii.com). Pe scurt: tot ce scrii în agendă rămâne pe telefonul tău. Noi nu avem servere, nu cerem cont, nu afișăm reclame și nu folosim instrumente de analiză sau urmărire.</p>
+<p>Aplicația Agenda Maestrului 2027 („aplicația”) este publicată pe Google Play de Florin Vasii (florinvasii.com). Pe scurt: tot ce scrii în agendă rămâne pe telefonul tău. Nu cerem cont, nu afișăm reclame și nu folosim instrumente de analiză sau urmărire. Doar dacă pornești tu „Asistentul tău AI” sau folosești transcrierea inclusă în Agenda PRO, datele descrise mai jos trec prin serverul agendei (agenda.florinvasii.com).</p>
 
 <h2>1. Ce date sunt în aplicație și unde stau</h2>
 <ul>
@@ -25,7 +25,7 @@
 <li><b>NFC</b>: ca să trimiți cartea ta de vizită digitală atingând alt telefon și ca să primești cartea altcuiva. Cartea trimisă este un link către o pagină publică (florinvasii-magicapp.github.io/carte). Datele cărții stau doar în partea linkului de după semnul #, pe care browserul nu o trimite la server, așa că nu sunt salvate nicăieri.</li>
 <li><b>Fișiere</b>: aplicația vede doar fișierele sau folderele pe care le alegi tu explicit din selectorul Android.</li>
 <li><b>Camera</b>: doar când vrei să scanezi un bon, un document sau o carte de vizită. Scanarea folosește scanerul de documente din serviciile Google Play, care rulează pe telefon. Recunoașterea textului de pe bonuri și cărți de vizită se face tot pe telefon.</li>
-<li><b>Internet</b>: folosit doar pentru funcțiile de inteligență artificială descrise mai jos, atunci când le pornești tu.</li>
+<li><b>Internet</b>: folosit doar pentru funcțiile de inteligență artificială și pentru Asistentul tău AI, descrise mai jos, atunci când le pornești tu.</li>
 </ul>
 
 <h2>3. Funcțiile de inteligență artificială (opționale)</h2>
@@ -37,9 +37,20 @@
 Cheile API stau doar pe telefonul tău și nu intră în nicio copie de siguranță.</p>
 <p>Dacă nu pui nicio cheie, aplicația nu trimite nimic pe internet.</p>
 
+<h2>3a. Asistentul tău AI (opțional)</h2>
+<p>Din Mai mult → Asistentul tău AI poți da acces unui asistent AI ales de tine (de exemplu Claude, ChatGPT, Meta AI sau unul propriu) să citească și să scrie în agendă. Funcția e oprită până o pornești tu.</p>
+<ul>
+<li>Pe serverul agendei (agenda.florinvasii.com, găzduit la Hostinger, în UE) ajung doar secțiunile pe care le permiți tu, pe fiecare secțiune: taskuri și întâlniri, notițele zilelor, oameni, cheltuieli, rezumatele ședințelor. Înregistrările audio, documentele și cheile API nu ajung acolo.</li>
+<li>Asistentul primește aceste date prin conexiune criptată, doar cât timp e conectat. Ce face asistentul cu ele e guvernat de politica furnizorului lui (Anthropic, OpenAI, Meta etc.).</li>
+<li>Ce scrie asistentul în agendă apare cu numele lui și poate fi anulat. Asistentul nu poate șterge nimic.</li>
+<li>Poți retrage accesul oricând. „Oprește tot și șterge datele de pe server” șterge imediat tot ce era pe server pentru agenda ta.</li>
+</ul>
+<h2>3b. Transcrierea inclusă în Agenda PRO (opțional)</h2>
+<p>Cu Agenda PRO, înregistrările ședințelor se transcriu și se rezumă fără o cheie API proprie: aplicația trimite înregistrarea audio, prin conexiune criptată, la serverul agendei, care o trimite mai departe la Google (Gemini, prin Vertex AI) și întoarce textul în aplicație. Serverul nu păstrează înregistrarea și nici textul; ține doar câte minute ai folosit în luna curentă și dacă abonamentul PRO e activ (verificat la Google Play) sau ce cod PRO ai folosit. Prelucrarea la Google e guvernată de <a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a>.</p>
+
 <h2>4. Ce nu facem</h2>
 <ul>
-<li>Nu colectăm, nu vindem și nu închiriem datele tale.</li>
+<li>Nu vindem și nu închiriem datele tale și nu le folosim în alt scop decât funcțiile pe care le pornești tu.</li>
 <li>Nu avem reclame, nu folosim cookie-uri și nici instrumente de analiză sau urmărire.</li>
 <li>Nu creăm profiluri de utilizator.</li>
 </ul>
@@ -54,7 +65,7 @@ Cheile API stau doar pe telefonul tău și nu intră în nicio copie de siguran�
 <p>Aplicația este făcută pentru adulți, în special pentru profesioniști din vânzări, și nu se adresează copiilor sub 16 ani.</p>
 
 <h2>8. Drepturile tale</h2>
-<p>Conform GDPR, ai dreptul de acces, rectificare, ștergere, restricționare și portabilitate a datelor, precum și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (dataprotection.ro). Pentru că datele stau pe telefonul tău, le controlezi direct din aplicație.</p>
+<p>Conform GDPR, ai dreptul de acces, rectificare, ștergere, restricționare și portabilitate a datelor, precum și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (dataprotection.ro). Pentru că datele stau pe telefonul tău, le controlezi direct din aplicație. Datele de pe serverul agendei le ștergi din Asistentul tău AI → Oprește tot, sau scriindu-ne la adresa de mai jos.</p>
 
 <h2>9. Modificări</h2>
 <p>Dacă schimbăm această politică, publicăm versiunea nouă pe această pagină, cu data actualizării.</p>
